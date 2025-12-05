@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="title">
+                <h2>Payment form example</h2>
+            </div>
+        </header>
+        <main>
+            <div class="error">
+                <p>Some fields are missing</p>
+            </div>
+            <div class="row1">
+                <div class="card">
+                    <label for="card">Card #</label>
+                    <input type="text" placeholder="xxxxx-xxxxx-xxxxx-xxxxx">
+                </div>
+                <div class="cvc">
+                    <label for="cvc">CVC #</label>
+                    <input type="text" placeholder="0000">
+                </div>
+                <div class="amount">
+                    <label for="amount">Amount</label>
+                    <div class="div">
+                        <span>$</span>
+                        <input type="number" step="0.01" min="0" placeholder="Amount">
+                    </div>
+                </div>
+            </div>
+            <div class="row2">
+                <div class="firstName">
+                    <label for="firstName">First Name</label>
+                    <input type="text">
+                </div>
+                <div class="lastName">
+                    <label for="lastName">Last Name</label>
+                    <input type="text">
+                </div>
+            </div>
+            <div class="row3">
+                <div class="city">
+                    <label for="city">City</label>
+                    <input type="text">
+                </div>
+                <div class="state">
+                    <label for="state">State</label>
+                    <input type="text" placeholder="Enter a State">
+                </div>
+                <div class="zip">
+                    <label for="zip">Postal Code</label>
+                    <input type="text">
+                </div>
+            </div>
+            <div class="row4">
+                <div class="payment">
+                    <label for="payment">We Accept:</label>
+                    <div class="creditCards">
+                        <div>
+                            <input type="radio" name="CC">
+                            <label for="payment"><i class="fa-brands fa-cc-visa"></i></label>
+                        </div>
+                        <div>
+                            <input type="radio" name="CC">
+                            <label for="payment"><i class="fa-brands fa-cc-mastercard"></i></label>
+                        </div>
+                        <div>
+                            <input type="radio" name="CC">
+                            <label for="payment"><i class="fa-brands fa-cc-amex"></i></label>
+                        </div>
+                        <div>
+                            <input type="radio" name="CC">
+                            <label for="payment"><i class="fa-brands fa-cc-discover"></i></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="message">
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message"></textarea>
+                    <p>Add any notes here.</p>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <button class="btn btnCancel">Cancel</button>
+            <button class="btn btnSend">Send</button>
+        </footer>
+    </div>
+</body>
+
+</html>
